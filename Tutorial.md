@@ -11,3 +11,5 @@ Once registered, to attach a Dialog tree to an entity, you must simply execute t
 Adding a quest to a dialog happens during the building process of the dialog. An end-node may have a quest attached.
 
 The quest has to be registered with the QuestManager prior to being added to a dialog. Currently, a quest is created by inheriting either SimpleQuest or StagedQuest and using the methods of those classes to add Requirements/Objectives/Rewards.
+
+Once created, the new quest class should be registered with the QuestTypeAdapterFactory from GsonUtils to ensure proper serialization/deserialization of the quest data. This is done using GsonUtils.
